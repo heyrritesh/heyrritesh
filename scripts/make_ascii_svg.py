@@ -38,7 +38,7 @@ def render_ascii_svg(input_path: Path, output_path: Path, columns: int) -> None:
         pieces = []
         for column in range(columns):
             brightness = image.getpixel((column, row))
-            char_index = round((255 - brightness) / 255 * (len(characters) - 1))
+            char_index = round(brightness / 255 * (len(characters) - 1))
             color_index = min(len(palette) - 1, char_index * len(palette) // len(characters))
             char = html.escape(characters[char_index])
             pieces.append('<tspan fill="{}">{}</tspan>'.format(palette[color_index], char))

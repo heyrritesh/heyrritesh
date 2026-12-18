@@ -3,7 +3,7 @@
     <img src="./cards/hero.svg" width="100%" alt="Hey, I'm Ritesh. I build software and explore new ideas." />
   </a>
   <br />
-  <img src="./cards/avatar-ascii.svg" width="52%" alt="ASCII art portrait generated from my GitHub avatar." />
+  <img src="./cards/avatar-ascii.svg" width="68%" alt="ASCII art portrait generated from my GitHub avatar." />
   <br />
   <img src="./cards/heatmap.svg" width="100%" alt="My GitHub contribution activity over the last year." />
   <br />
